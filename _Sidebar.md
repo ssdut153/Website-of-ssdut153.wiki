@@ -1,3 +1,3 @@
-` Get started`
+` 用户手册`
   * [[Home|主页]]
   * [[About|关于]]
