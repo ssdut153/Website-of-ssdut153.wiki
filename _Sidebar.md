@@ -1,3 +1,3 @@
 ` Get started`
-  * [[Home|Home]]
+  * [[Home|主页]]
   * [[About|关于]]
