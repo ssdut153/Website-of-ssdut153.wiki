@@ -1,3 +1,3 @@
-`目录`
-  * [[Home]]
-  * [[About]]
+` Get started`
+  * [[Home|Home]]
+  * [[About|关于]]
